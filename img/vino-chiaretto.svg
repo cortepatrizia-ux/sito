@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200">
+<defs>
+ <filter id="w" x="-20%" y="-20%" width="140%" height="140%">
+  <feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="3" seed="9" result="n"/>
+  <feDisplacementMap in="SourceGraphic" in2="n" scale="26" xChannelSelector="R" yChannelSelector="G" result="d"/>
+  <feGaussianBlur in="d" stdDeviation="1.2"/>
+ </filter>
+ <filter id="g" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="10" result="t"/>
+  <feColorMatrix in="t" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.4 1.1" result="m"/>
+  <feComposite in="SourceGraphic" in2="m" operator="in"/>
+ </filter>
+ <filter id="e" x="-20%" y="-20%" width="140%" height="140%">
+  <feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="3" seed="9" result="n"/>
+  <feDisplacementMap in="SourceGraphic" in2="n" scale="26" xChannelSelector="R" yChannelSelector="G"/>
+ </filter>
+</defs>
+<g filter="url(#w)">
+ <ellipse cx="110" cy="100" rx="78" ry="70" fill="#f5c2b4" opacity=".55"/>
+ <ellipse cx="104" cy="104" rx="66" ry="60" fill="#e89a8c" opacity=".55"/>
+ <ellipse cx="96" cy="112" rx="40" ry="34" fill="#e89a8c" opacity=".35"/>
+</g>
+<g filter="url(#e)"><ellipse cx="104" cy="104" rx="66" ry="60" fill="none" stroke="#d4705f" stroke-width="2.2" opacity=".45"/></g>
+<g filter="url(#g)"><ellipse cx="108" cy="102" rx="70" ry="64" fill="#d4705f" opacity=".22"/></g>
+</svg>
